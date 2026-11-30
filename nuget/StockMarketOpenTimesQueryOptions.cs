@@ -11,7 +11,7 @@ namespace APIVerve.API.StockMarketOpenTimes
     public class StockMarketOpenTimesQueryOptions
     {
         /// <summary>
-        /// The stock exchange code
+        /// The stock exchange code (e.g., NYSE, LSE, NSE). ISO 10383 MIC codes such as XNYS, XNAS, XLON, XETR and XTKS, and aliases such as XETRA and NYSEARCA, are accepted and answered under the venue's own code
         /// </summary>
         [JsonProperty("exchange")]
         public string Exchange { get; set; }
