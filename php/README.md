@@ -75,19 +75,21 @@ $client = new Client(
     "timezone": "America/New_York",
     "exchange": "NYSE",
     "fullName": "New York Stock Exchange",
-    "isOpen": false,
-    "openingTime": "2026-11-06 09:30:00",
-    "closingTime": "2026-11-06 16:00:00",
-    "status": "closed",
+    "isOpen": true,
+    "openingTime": "2026-12-09 09:30:00",
+    "closingTime": "2026-12-09 16:00:00",
+    "status": "open",
     "holidayName": null,
-    "localTime": "2026-11-06 01:26:52",
+    "localTime": "2026-12-09 15:50:13",
     "isHalfDay": false,
     "earlyCloseTime": null,
-    "nextChange": "open",
-    "nextOpen": "2026-11-06T09:30:00-05:00",
-    "nextClose": "2026-11-06T16:00:00-05:00",
-    "minutesUntilChange": 484,
-    "calendarVerified": true
+    "nextChange": "close",
+    "nextOpen": "2026-12-10T09:30:00-05:00",
+    "nextClose": "2026-12-09T16:00:00-05:00",
+    "minutesUntilChange": 10,
+    "calendarVerified": true,
+    "breakStart": null,
+    "breakEnd": null
   }
 }
 ```
