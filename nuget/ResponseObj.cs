@@ -79,6 +79,12 @@ namespace APIVerve.API.StockMarketOpenTimes
 
         [JsonProperty("calendarVerified")]
         public bool? CalendarVerified { get; set; }
+
+        [JsonProperty("breakStart")]
+        public object BreakStart { get; set; }
+
+        [JsonProperty("breakEnd")]
+        public object BreakEnd { get; set; }
     }
 
     public partial class Premium
