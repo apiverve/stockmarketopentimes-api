@@ -72,6 +72,8 @@ class StockmarketopentimesData {
   String? nextClose;
   num? minutesUntilChange;
   bool? calendarVerified;
+  dynamic breakStart;
+  dynamic breakEnd;
 
   StockmarketopentimesData({
     this.timezone,
@@ -90,6 +92,8 @@ class StockmarketopentimesData {
     this.nextClose,
     this.minutesUntilChange,
     this.calendarVerified,
+    this.breakStart,
+    this.breakEnd,
   });
 
   factory StockmarketopentimesData.fromJson(Map<String, dynamic> json) => StockmarketopentimesData(
@@ -109,6 +113,8 @@ class StockmarketopentimesData {
       nextClose: json['nextClose'],
       minutesUntilChange: json['minutesUntilChange'],
       calendarVerified: json['calendarVerified'],
+      breakStart: json['breakStart'],
+      breakEnd: json['breakEnd'],
     );
 }
 
