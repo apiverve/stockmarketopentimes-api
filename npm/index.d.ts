@@ -41,6 +41,8 @@ declare module '@apiverve/stockmarketopentimes' {
       nextClose:          Date | null;
       minutesUntilChange: number | null;
       calendarVerified:   boolean | null;
+      breakStart:         null;
+      breakEnd:           null;
   }
 
   export default class stockmarketopentimesWrapper {
